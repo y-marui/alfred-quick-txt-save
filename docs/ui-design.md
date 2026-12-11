@@ -1,3 +1,6 @@
+---
+description: "Alfred の Script Filter の結果アイテム（title・subtitle・arg など）の構造と書式の規約（Unicode 絵文字の禁止など）と、save コマンドの表示例。結果行の表示を作る・変えるときに読む。"
+---
 # UI Design
 
 Alfred Quick Text Save presents results through Alfred's Script Filter JSON format.

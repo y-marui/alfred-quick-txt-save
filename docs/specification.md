@@ -1,3 +1,6 @@
+---
+description: "save コマンドの動作（保存先パスの解決、ファイル名の扱い、結果アイテム、write サブコマンド）、データフロー、エラー処理、設定変数、性能などの制約を定義する。機能を追加・変更する前に読む。"
+---
 # Specification
 
 Functional specification and behavior definition for alfred-quick-txt-save.

@@ -1,3 +1,6 @@
+---
+description: "docs/architecture.md と docs/file-map.md の更新案を、ローカル LLM（読み取り専用）に作らせるためのプロンプト集。主 AI が実ファイルで検証してから保存する前提で、ドキュメントを更新するときに読む。"
+---
 # Maintenance Prompts
 
 Prompts for a local LLM (read-only) to draft updates to `docs/` files. The

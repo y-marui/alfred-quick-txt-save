@@ -1,3 +1,6 @@
+---
+description: "このワークフローの Go 構成（cmd/quick-txt-save-alfred と internal/ の各層、list と write の 2 段のディスパッチ、{clipboard} の受け渡し、Universal Action）、パッケージング、設定の扱いを説明する。構造を変更する前や、どこに何を置くか判断するときに読む。"
+---
 # Architecture
 
 ## Overview

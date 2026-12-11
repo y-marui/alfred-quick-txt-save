@@ -1,3 +1,6 @@
+---
+description: "このワークフローの Configuration Builder 変数（save_dir、file_prefix、file_ext）の一覧、読み取りの優先順位、設定パネルの開き方、変数を追加する手順を扱う。設定項目を追加・変更するときに読む。"
+---
 # Configuration Builder
 
 Alfred's **Configure Workflow** panel provides a user-facing UI to set workflow variables.
