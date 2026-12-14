@@ -1,5 +1,5 @@
 ---
-description: "docs/architecture.md と docs/file-map.md の更新案を、ローカル LLM（読み取り専用）に作らせるためのプロンプト集。主 AI が実ファイルで検証してから保存する前提で、ドキュメントを更新するときに読む。"
+description: "docs/architecture.md の更新案を、ローカル LLM（読み取り専用）に作らせるためのプロンプト集。主 AI が実ファイルで検証してから保存する前提で、ドキュメントを更新するときに読む。"
 ---
 # Maintenance Prompts
 
@@ -33,24 +33,5 @@ Steps:
 | Library / Module | Purpose |
 |---|---|
 
-Note: keep Overview to 3 lines max. Don't list file-level detail (that's
-file-map.md's job). List only key dependencies, not every one.
-```
-
-## Update docs/file-map.md
-
-```
-For the files touched in this session, propose additions to docs/file-map.md
-following this format:
-
-# File Map
-
-_Last updated: YYYY-MM-DD_
-
-## [Module / Feature Name]
-| File | Role | Key Dependencies |
-|---|---|---|
-
-Note: don't try to cover every file — only ones actually read or edited this
-session. Don't list unexplored files. Update the "Last updated" date.
+Note: keep Overview to 3 lines max. Don't list file-level detail. List only key dependencies, not every one.
 ```
